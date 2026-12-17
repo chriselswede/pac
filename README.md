@@ -9,7 +9,7 @@ The Photo Album Creator, PAC, automatically creates a simple html/css photo albu
 
 
 ### DISCLAIMER:  
-ANY USAGE OF HANACLEANER ASSUMES THAT YOU HAVE UNDERSTOOD AND AGREED THAT:
+ANY USAGE OF PAC ASSUMES THAT YOU HAVE UNDERSTOOD AND AGREED THAT:
 1. PAC is open source  
 2. PAC is provided "as is"  
 3. PAC is to be used on "your own risk" 
